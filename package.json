@@ -3,7 +3,7 @@
   "type": "module",
   "version": "1.0.0",
   "private": true,
-  "description": "我学习 AI Agent 时整理的笔记，包括 Pi、OpenSandbox、DeerFlow、LoopX、OpenClaw、Hermes 与通用软件工程基础。",
+  "description": "我的个人学习网站：分享 Agent Harness、Runtime 与相关工程实践的学习笔记。",
   "license": "MIT",
   "homepage": "https://jasonbuildai.github.io/cairn-notes/",
   "engines": {
@@ -12,9 +12,9 @@
   "scripts": {
     "dev": "astro dev",
     "start": "astro dev",
-    "build": "npm run check:content && astro build && node scripts/localize-english-code-ui.mjs",
+    "build": "npm run check:content && astro build",
     "preview": "astro preview",
-    "check:content": "node scripts/check-public-content.mjs",
+    "check:content": "node scripts/check-content.mjs",
     "assets": "node scripts/generate-brand-assets.mjs",
     "astro": "astro"
   },
