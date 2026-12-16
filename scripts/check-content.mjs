@@ -33,13 +33,26 @@ function walk(directory, visit) {
 
 const pages = new Set(['/']);
 const markdownFiles = [];
-for (const entry of fs.readdirSync(docsRoot, { withFileTypes: true })) {
-	if (!entry.isFile() || !/\.mdx?$/.test(entry.name)) continue;
-	const file = path.join(docsRoot, entry.name);
-	markdownFiles.push(file);
-	const slug = entry.name.replace(/\.mdx?$/, '');
-	pages.add(slug === 'index' || slug === '404' ? '/' : `/${slug}/`);
+function collectDocs(directory, relDir = '') {
+	for (const entry of fs.readdirSync(directory, { withFileTypes: true })) {
+		if (entry.isDirectory()) {
+			collectDocs(path.join(directory, entry.name), relDir ? `${relDir}/${entry.name}` : entry.name);
+			continue;
+		}
+		if (!entry.isFile() || !/\.mdx?$/.test(entry.name)) continue;
+		const file = path.join(directory, entry.name);
+		markdownFiles.push(file);
+		const slug = entry.name.replace(/\.mdx?$/, '');
+		if (slug === '404') continue;
+		const full = relDir ? `${relDir}/${slug}` : slug;
+		if (slug === 'index') {
+			pages.add(relDir ? `/${relDir}/` : '/');
+		} else {
+			pages.add(`/${full}/`);
+		}
+	}
 }
+collectDocs(docsRoot);
 
 walk(root, (file) => {
 	if (/\.(zip|tar|tgz|gz|7z|rar)$/i.test(file)) {

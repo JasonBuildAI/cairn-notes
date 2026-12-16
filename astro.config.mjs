@@ -10,6 +10,9 @@ export default defineConfig({
 	site,
 	base,
 	trailingSlash: 'always',
+	redirects: {
+		'/': '/cairn-notes/agent-harness-runtime/',
+	},
 	integrations: [
 		starlight({
 			title: 'Cairn Notes',
@@ -44,6 +47,21 @@ export default defineConfig({
 				{ tag: 'script', attrs: { src: `${base}/image-zoom.js`, defer: true } },
 			],
 			sidebar: [
+				{
+					label: 'Pi 架构设计',
+					items: [
+						{ label: '一文读懂 Pi 架构设计', slug: 'pi-architecture' },
+						{ label: '2. Coding Agent 整体架构', slug: 'pi-architecture/02-coding-agent' },
+						{ label: '3. pi-agent-core 包详解', slug: 'pi-architecture/03-agent-core' },
+						{ label: '4. pi-coding-agent 包详解', slug: 'pi-architecture/04-coding-agent' },
+						{ label: '5. AgentSession 详解', slug: 'pi-architecture/05-agentsession' },
+						{ label: '6. 配套能力包', slug: 'pi-architecture/06-capability-packages' },
+						{ label: '7. Coding Agent Harness 总结', slug: 'pi-architecture/07-coding-agent-harness-summary' },
+						{ label: '8. Durable Harness', slug: 'pi-architecture/08-durable-harness' },
+						{ label: '9. Evals 评测体系', slug: 'pi-architecture/09-evals' },
+						{ label: '10. 全文总结', slug: 'pi-architecture/10-summary' },
+					],
+				},
 				{
 					label: '文章',
 					items: [

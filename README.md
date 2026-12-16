@@ -6,6 +6,7 @@
 
 ## 文章
 
+- [一文读懂 Pi 架构设计：从零理解一个 Agent Harness](https://jasonbuildai.github.io/cairn-notes/pi-architecture/)：通过拆解 Pi 1.8 源码，从整体架构、Coding Agent 主链路、配套能力包、Durable Harness 到评测体系，理解一个成熟 Agent Harness 的设计方法。
 - [一文讲清楚 Agent、Harness、Runtime 三者关系](https://jasonbuildai.github.io/cairn-notes/agent-harness-runtime/)：五个概念、三层环境，把谁负责什么、边界在哪里摆清楚。
 - [从 0 到 100 学习 Agent Harness](https://jasonbuildai.github.io/cairn-notes/learning-agent-harness/)：按 Agent / Harness、Runtime、执行环境、基础设施四段，给出可执行的学习路线和重点项目。
 
