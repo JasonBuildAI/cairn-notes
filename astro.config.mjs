@@ -36,7 +36,7 @@ export default defineConfig({
 			customCss: ['./src/styles/custom.css'],
 			tableOfContents: { minHeadingLevel: 2, maxHeadingLevel: 3 },
 			head: [
-				{ tag: 'meta', attrs: { name: 'theme-color', content: '#203029' } },
+				{ tag: 'meta', attrs: { name: 'theme-color', content: '#1a1816' } },
 				{ tag: 'meta', attrs: { name: 'copyright', content: 'Cairn Notes · 个人学习分享，请勿商业化' } },
 				{ tag: 'meta', attrs: { property: 'og:image', content: `${site}${base}/og-image.png` } },
 				{ tag: 'meta', attrs: { property: 'og:image:width', content: '1200' } },
