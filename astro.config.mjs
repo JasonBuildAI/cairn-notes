@@ -67,6 +67,7 @@ export default defineConfig({
 					items: [
 						{ label: '一文讲清楚三者关系', slug: 'agent-harness-runtime' },
 						{ label: '从 0 到 100 学习 Agent Harness', slug: 'learning-agent-harness' },
+						{ label: 'FreeHand 极简 Harness 拆解', slug: 'freehand-harness' },
 					],
 				},
 			],
