@@ -10,6 +10,7 @@
 - [一文讲清楚 Agent、Harness、Runtime 三者关系](https://jasonbuildai.github.io/cairn-notes/agent-harness-runtime/)：五个概念、三层环境，把谁负责什么、边界在哪里摆清楚。
 - [从 0 到 100 学习 Agent Harness](https://jasonbuildai.github.io/cairn-notes/learning-agent-harness/)：按 Agent / Harness、Runtime、执行环境、基础设施四段，给出可执行的学习路线和重点项目。
 - [FreeHand 拆解：把决定权还给模型本身的极简 Harness 系统](https://jasonbuildai.github.io/cairn-notes/freehand-harness/)：拆解微软开源的极简 Agent Harness——200 词系统提示、单 bash 工具、可编辑上下文与单循环运行时，以及它与主流 Harness 的区别。
+- [从 RPA 到 Skydive：AI 如何学会操作电脑](https://jasonbuildai.github.io/cairn-notes/rpa-to-skydive/)：Computer Use、Browser Use 与 RPA 的技术原理、边界和演进关系。
 
 ## 关于
 
